@@ -1,0 +1,23 @@
+{
+  "seed": 34117,
+  "repeats": 5,
+  "holdout_fraction_approx": 0.25,
+  "split_unit": "PSU=(rnd,samp,st,sec,fsu)",
+  "strata": [
+    "rnd",
+    "samp",
+    "st",
+    "sec",
+    "strm",
+    "sstrm"
+  ],
+  "singleton_strata_policy": "all singleton PSU retained in discovery",
+  "n_init_model_grid": 10,
+  "holdout_n_init": 5,
+  "max_iter": 2500,
+  "analysis_n": 3724,
+  "phase2b_files_read_only": true,
+  "holdout_evaluation": "predict_proba only; no validation fit/refit",
+  "holdout_refinement_seed": 34117,
+  "holdout_refinement_n_init": 5
+}

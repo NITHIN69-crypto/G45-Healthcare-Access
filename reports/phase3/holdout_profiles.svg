@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500"><rect width="100%" height="100%" fill="white"/>
+<text x="450" y="32" text-anchor="middle" font-family="Arial" font-size="21" font-weight="bold">Holdout response profiles</text>
+<text x="450" y="56" text-anchor="middle" font-family="Arial" font-size="12" fill="#555">Mean observed item endorsement by aligned class</text>
+<line x1="95" y1="410.0" x2="850" y2="410.0" stroke="#ddd"/>
+<text x="83" y="414.0" text-anchor="end" font-family="Arial" font-size="11">0.0</text>
+<line x1="95" y1="346.0" x2="850" y2="346.0" stroke="#ddd"/>
+<text x="83" y="350.0" text-anchor="end" font-family="Arial" font-size="11">0.2</text>
+<line x1="95" y1="282.0" x2="850" y2="282.0" stroke="#ddd"/>
+<text x="83" y="286.0" text-anchor="end" font-family="Arial" font-size="11">0.4</text>
+<line x1="95" y1="218.0" x2="850" y2="218.0" stroke="#ddd"/>
+<text x="83" y="222.0" text-anchor="end" font-family="Arial" font-size="11">0.6</text>
+<line x1="95" y1="154.0" x2="850" y2="154.0" stroke="#ddd"/>
+<text x="83" y="158.0" text-anchor="end" font-family="Arial" font-size="11">0.8</text>
+<line x1="95" y1="90.0" x2="850" y2="90.0" stroke="#ddd"/>
+<text x="83" y="94.0" text-anchor="end" font-family="Arial" font-size="11">1.0</text>
+<polyline points="95.0,408.1 178.9,410.0 262.8,407.6 346.7,90.0 430.6,410.0" fill="none" stroke="#e97132" stroke-width="2"/>
+<polyline points="95.0,352.5 178.9,408.9 262.8,360.7 346.7,408.0 430.6,408.5" fill="none" stroke="#196b24" stroke-width="2"/>
+<polyline points="95.0,392.4 178.9,90.0 262.8,404.6 346.7,399.8 430.6,409.9" fill="none" stroke="#0f9ed5" stroke-width="2"/>
+<polyline points="514.4,409.7 598.3,410.0 682.2,407.5 766.1,90.0 850.0,410.0" fill="none" stroke="#0f9ed5" stroke-width="2"/>
+<polyline points="514.4,359.2 598.3,409.4 682.2,358.5 766.1,408.0 850.0,407.7" fill="none" stroke="#a02b93" stroke-width="2"/>
+<polyline points="514.4,389.1 598.3,90.0 682.2,405.9 766.1,402.0 850.0,410.0" fill="none" stroke="#156082" stroke-width="2"/>
+<text x="95" y="75" font-family="Arial" font-size="13" fill="#e97132">discovery: class 1</text>
+<text x="95" y="75" font-family="Arial" font-size="13" fill="#196b24">discovery: class 2</text>
+<text x="95" y="75" font-family="Arial" font-size="13" fill="#0f9ed5">discovery: class 3</text>
+<text x="465" y="75" font-family="Arial" font-size="13" fill="#0f9ed5">validation: class 1</text>
+<text x="465" y="75" font-family="Arial" font-size="13" fill="#a02b93">validation: class 2</text>
+<text x="465" y="75" font-family="Arial" font-size="13" fill="#156082">validation: class 3</text>
+<text x="170.5" y="435" text-anchor="middle" font-family="Arial" font-size="11">service unavailability</text>
+<text x="321.5" y="435" text-anchor="middle" font-family="Arial" font-size="11">quality or doctor unavailability</text>
+<text x="472.5" y="435" text-anchor="middle" font-family="Arial" font-size="11">facility too far</text>
+<text x="623.5" y="435" text-anchor="middle" font-family="Arial" font-size="11">long wait</text>
+<text x="774.5" y="435" text-anchor="middle" font-family="Arial" font-size="11">financial constraint</text>
+</svg>

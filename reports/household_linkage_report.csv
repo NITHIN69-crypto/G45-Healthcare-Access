@@ -1,0 +1,8 @@
+level,grain,records,distinct_complete_household_keys,incomplete_key_records,matched_household_keys,unmatched_complete_household_keys,unmatched_complete_key_records,canonical_link_rule,status
+1,household,139732,138878,854,138878,0,0,all 16 key fields must be nonblank and exactly equal to L1,review
+2,person,651732,139735,0,138878,857,4059,all 16 key fields must be nonblank and exactly equal to L1,review
+3,deceased_person,3936,3872,20,3872,0,0,all 16 key fields must be nonblank and exactly equal to L1,review
+4,hospitalisation_episode,121584,100254,0,99627,627,748,all 16 key fields must be nonblank and exactly equal to L1,review
+5,ailment_spell,96277,56819,520,56819,0,0,all 16 key fields must be nonblank and exactly equal to L1,review
+6,vaccination_event,167051,56081,0,55715,366,977,all 16 key fields must be nonblank and exactly equal to L1,review
+7,pregnancy_event,37557,36653,238,36653,0,0,all 16 key fields must be nonblank and exactly equal to L1,review

@@ -1,0 +1,302 @@
+﻿level,file,field,description,block,item,column,field_length,byte_start,byte_end,official_remarks
+1,hhscsL1.csv,rnd,Round,,,,2,1,2,"""80"" Generated"
+1,hhscsL1.csv,sch,Schedule,,,,3,3,5,"""250"" Generated"
+1,hhscsL1.csv,fsu,FSU Serial No.,,,,5,6,10,"generated from sch 0.0, item 1, block 1"
+1,hhscsL1.csv,samp,Sample,,,,1,11,11,"generated from sch 0.0, item 4, block 1"
+1,hhscsL1.csv,sec,Sector,,,,1,12,12,"generated from sch 0.0, item 5, block 1"
+1,hhscsL1.csv,st,State,,,,2,13,14,first 2 digit of NSS region
+1,hhscsL1.csv,nssreg,NSS-Region,,,,3,15,17,"generated from sch 0.0, item 6, block 1"
+1,hhscsL1.csv,dist,District,,,,2,18,19,"generated from sch 0.0, item 7, block 1"
+1,hhscsL1.csv,strm,Stratum,,,,3,20,22,"generated from sch 0.0, item 8, block 1"
+1,hhscsL1.csv,sstrm,Sub-stratum,,,,2,23,24,"generated from sch 0.0, item 9, block 1"
+1,hhscsL1.csv,subrnd,Sub-Round,,,,1,25,25,"generated from sch 0.0, item 10, block 1"
+1,hhscsL1.csv,sro,FOD-Sub-Region,,,,4,26,29,"generated from sch 0.0, item 11, block 1"
+1,hhscsL1.csv,suno,Sample SU No.,1,8,,2,30,31,
+1,hhscsL1.csv,sd,Sample Sub-division no.,1,12,,1,32,32,
+1,hhscsL1.csv,sss,Second-stage-stratum no.,1,13,,1,33,33,
+1,hhscsL1.csv,hhd,Sample hhld. No.,1,14,,2,34,35,
+1,hhscsL1.csv,level,Level,,,,2,36,37,"""01"" Generated"
+1,hhscsL1.csv,svc,Survey Code,1,15,,1,38,38,
+1,hhscsL1.csv,b1i16,Reason for substitution Code,1,16,,1,39,39,
+1,hhscsL1.csv,infcode,Sl.no. of informant,2,6,,2,40,41,
+1,hhscsL1.csv,b2i9,Response Code,2,9,,1,42,42,
+1,hhscsL1.csv,date,Date of Survey,2,2(i),,8,43,50,"""DD MM YYYY"""
+1,hhscsL1.csv,time,Time to canvass (minutes),2,3,,3,51,53,
+1,hhscsL1.csv,hhsz,Household size,5,1,,2,54,55,
+1,hhscsL1.csv,b5i2,Religion,5,2,,1,56,56,
+1,hhscsL1.csv,b5i3,Social group,5,3,,1,57,57,
+1,hhscsL1.csv,b5i4,Household type,5,4,,1,58,58,
+1,hhscsL1.csv,b5i5,Whether there was a sudden outbreak of communicable disease in the community,5,5,,1,59,59,
+1,hhscsL1.csv,b5i6,Amount of medical insurance premium (Rs.),5,6,,8,60,67,
+1,hhscsL1.csv,b5i7,Usual consumer expenditure in a month for household purposes out of purchase of goods and services (A),5,7,,8,68,75,
+1,hhscsL1.csv,b5i8,Imputed value of usual consumption in a month from home grown stock (B),5,8,,8,76,83,
+1,hhscsL1.csv,b5i9,"Imputed value of Usual consumption in a month from wages in kind,free collection,gifts etc. (C)",5,9,,8,84,91,
+1,hhscsL1.csv,b5i10,"Expenditure on purchase of items like clothing, footwear etc during last 365 days (D)",5,10,,8,92,99,
+1,hhscsL1.csv,b5i11,Expenditure on purchase of household durables during last 365 days (E),5,11,,8,100,107,
+1,hhscsL1.csv,umce,Household usual consumer expenditure (Rs.),5,12,,8,108,115,
+1,hhscsL1.csv,mult,Mult,,,,12,116,127,
+1,hhscsL1.csv,nst,Total no. of FSUs in sub-stratum (Nst),,,,8,128,135,
+1,hhscsL1.csv,nstj,No. of sample FSUs in sub-stratum (nstj),,,,5,136,140,
+1,hhscsL1.csv,subdvsn,Total no. of Sub-Division (D),,,,3,141,143,"Sch. 0.0, block 4.2A, item 3"
+1,hhscsL1.csv,caph,Number of listed households (H),,,,5,144,148,"Sch. 0.0, block 6, col. 4"
+1,hhscsL1.csv,smah,Number of selected households (h),,,,2,149,150,"Sch. 0.0, block 6, col. 5"
+2,hhscsL2.csv,rnd,Round,,,,2,1,2,"""80"" Generated"
+2,hhscsL2.csv,sch,Schedule,,,,3,3,5,"""250"" Generated"
+2,hhscsL2.csv,fsu,FSU Serial No.,,,,5,6,10,"generated from sch 0.0, item 1, block 1"
+2,hhscsL2.csv,samp,Sample,,,,1,11,11,"generated from sch 0.0, item 4, block 1"
+2,hhscsL2.csv,sec,Sector,,,,1,12,12,"generated from sch 0.0, item 5, block 1"
+2,hhscsL2.csv,st,State,,,,2,13,14,first 2 digit of NSS region
+2,hhscsL2.csv,nssreg,NSS-Region,,,,3,15,17,"generated from sch 0.0, item 6, block 1"
+2,hhscsL2.csv,dist,District,,,,2,18,19,"generated from sch 0.0, item 7, block 1"
+2,hhscsL2.csv,strm,Stratum,,,,3,20,22,"generated from sch 0.0, item 8, block 1"
+2,hhscsL2.csv,sstrm,Sub-stratum,,,,2,23,24,"generated from sch 0.0, item 9, block 1"
+2,hhscsL2.csv,subrnd,Sub-Round,,,,1,25,25,"generated from sch 0.0, item 10, block 1"
+2,hhscsL2.csv,sro,FOD-Sub-Region,,,,4,26,29,"generated from sch 0.0, item 11, block 1"
+2,hhscsL2.csv,suno,Sample SU No.,1,8,,2,30,31,
+2,hhscsL2.csv,sd,Sample Sub-division no.,1,12,,1,32,32,
+2,hhscsL2.csv,sss,Second-stage-stratum no.,1,13,,1,33,33,
+2,hhscsL2.csv,hhd,Sample hhld. No.,1,14,,2,34,35,
+2,hhscsL2.csv,level,Level,,,,2,36,37,"""02"" Generated"
+2,hhscsL2.csv,b3c1,Person serial no.,3A/3B,All,1,2,38,39,
+2,hhscsL2.csv,b3c3,Relation to head,3A/3B,All,3,1,40,40,
+2,hhscsL2.csv,b3c4,Gender,3A/3B,All,4,1,41,41,
+2,hhscsL2.csv,b3c5,Age(in years),3A/3B,All,5,3,42,44,
+2,hhscsL2.csv,b3c6,Marital status,3A/3B,All,6,1,45,45,
+2,hhscsL2.csv,b3c7,Highest educational level attained,3A/3B,All,7,2,46,47,
+2,hhscsL2.csv,b3c8,Whether received any vaccine,3A/3B,All,8,1,48,48,
+2,hhscsL2.csv,b3c9,Whether hospitalised,3A/3B,All,9,1,49,49,
+2,hhscsL2.csv,b3c10,No. of times hospitalised,3A/3B,All,10,3,50,52,
+2,hhscsL2.csv,b3c11,Whether pregnant,3A/3B,All,11,1,53,53,
+2,hhscsL2.csv,b3c12,Whether paid major share for childbirth expenses,3A/3B,All,12,1,54,54,
+2,hhscsL2.csv,b3c13,Whether suffered from any communicable disease,3A/3B,All,13,2,55,56,
+2,hhscsL2.csv,b3c14,Whether suffering from any chronic ailment,3A/3B,All,14,1,57,57,
+2,hhscsL2.csv,b3c15,Whether suffered/suffering from any other ailment: any time during last 15 days,3A/3B,All,15,1,58,58,
+2,hhscsL2.csv,b3c16,Whether suffered/suffering from any other ailment: on the day before date of survey,3A/3B,All,16,1,59,59,
+2,hhscsL2.csv,b3c17,Whether covered by any scheme for health financing scheme insurance,3A/3B,All,17,2,60,61,
+2,hhscsL2.csv,mult,Mult,,,,12,62,73,
+2,hhscsL2.csv,nst,Total no. of FSUs in sub-stratum (Nst),,,,8,74,81,
+2,hhscsL2.csv,nstj,No. of sample FSUs in sub-stratum (nstj),,,,5,82,86,
+2,hhscsL2.csv,subdvsn,Total no. of Sub-Division (D),,,,3,87,89,"Sch. 0.0, block 4.2A, item 3"
+2,hhscsL2.csv,caph,Number of listed households (H),,,,5,90,94,"Sch. 0.0, block 6, col. 4"
+2,hhscsL2.csv,smah,Number of selected households (h),,,,2,95,96,"Sch. 0.0, block 6, col. 5"
+3,hhscsL3.csv,rnd,Round,,,,2,1,2,"""80"" Generated"
+3,hhscsL3.csv,sch,Schedule,,,,3,3,5,"""250"" Generated"
+3,hhscsL3.csv,fsu,FSU Serial No.,,,,5,6,10,"generated from sch 0.0, item 1, block 1"
+3,hhscsL3.csv,samp,Sample,,,,1,11,11,"generated from sch 0.0, item 4, block 1"
+3,hhscsL3.csv,sec,Sector,,,,1,12,12,"generated from sch 0.0, item 5, block 1"
+3,hhscsL3.csv,st,State,,,,2,13,14,first 2 digit of NSS region
+3,hhscsL3.csv,nssreg,NSS-Region,,,,3,15,17,"generated from sch 0.0, item 6, block 1"
+3,hhscsL3.csv,dist,District,,,,2,18,19,"generated from sch 0.0, item 7, block 1"
+3,hhscsL3.csv,strm,Stratum,,,,3,20,22,"generated from sch 0.0, item 8, block 1"
+3,hhscsL3.csv,sstrm,Sub-stratum,,,,2,23,24,"generated from sch 0.0, item 9, block 1"
+3,hhscsL3.csv,subrnd,Sub-Round,,,,1,25,25,"generated from sch 0.0, item 10, block 1"
+3,hhscsL3.csv,sro,FOD-Sub-Region,,,,4,26,29,"generated from sch 0.0, item 11, block 1"
+3,hhscsL3.csv,suno,Sample SU No.,1,8,,2,30,31,
+3,hhscsL3.csv,sd,Sample Sub-division no.,1,12,,1,32,32,
+3,hhscsL3.csv,sss,Second-stage-stratum no.,1,13,,1,33,33,
+3,hhscsL3.csv,hhd,Sample hhld. No.,1,14,,2,34,35,
+3,hhscsL3.csv,level,Level,,,,2,36,37,"""03"" Generated"
+3,hhscsL3.csv,b4c1,Person serial no.,4,All,1,2,38,39,starts from 91
+3,hhscsL3.csv,b4c3,Gender,4,All,3,1,40,40,
+3,hhscsL3.csv,b4c4,Age at death,4,All,4,3,41,43,
+3,hhscsL3.csv,b4c5,Whether medical attention received before death,4,All,5,1,44,44,
+3,hhscsL3.csv,b4c6,Whether hospitalised at least once during last 365 days,4,All,6,1,45,45,
+3,hhscsL3.csv,b4c7,No. of times hospitalised,4,All,7,2,46,47,
+3,hhscsL3.csv,b4c8,Reason for non-hospitalisation just before death,4,All,8,1,48,48,
+3,hhscsL3.csv,b4c9,Whether suffered from chronic ailment,4,All,9,1,49,49,
+3,hhscsL3.csv,b4c10,Whether suffered from any other ailment,4,All,10,1,50,50,
+3,hhscsL3.csv,b4c11,Whether pregnant any time during last 365 days,4,All,11,1,51,51,
+3,hhscsL3.csv,b4c12,Time of death,4,All,12,1,52,52,
+3,hhscsL3.csv,mult,Mult,,,,12,53,64,
+3,hhscsL3.csv,nst,Total no. of FSUs in sub-stratum (Nst),,,,8,65,72,
+3,hhscsL3.csv,nstj,No. of sample FSUs in sub-stratum (nstj),,,,5,73,77,
+3,hhscsL3.csv,subdvsn,Total no. of Sub-Division (D),,,,3,78,80,"Sch. 0.0, block 4.2A, item 3"
+3,hhscsL3.csv,caph,Number of listed households (H),,,,5,81,85,"Sch. 0.0, block 6, col. 4"
+3,hhscsL3.csv,smah,Number of selected households (h),,,,2,86,87,"Sch. 0.0, block 6, col. 5"
+4,hhscsL4.csv,rnd,Round,,,,2,1,2,"""80"" Generated"
+4,hhscsL4.csv,sch,Schedule,,,,3,3,5,"""250"" Generated"
+4,hhscsL4.csv,fsu,FSU Serial No.,,,,5,6,10,"generated from sch 0.0, item 1, block 1"
+4,hhscsL4.csv,samp,Sample,,,,1,11,11,"generated from sch 0.0, item 4, block 1"
+4,hhscsL4.csv,sec,Sector,,,,1,12,12,"generated from sch 0.0, item 5, block 1"
+4,hhscsL4.csv,st,State,,,,2,13,14,first 2 digit of NSS region
+4,hhscsL4.csv,nssreg,NSS-Region,,,,3,15,17,"generated from sch 0.0, item 6, block 1"
+4,hhscsL4.csv,dist,District,,,,2,18,19,"generated from sch 0.0, item 7, block 1"
+4,hhscsL4.csv,strm,Stratum,,,,3,20,22,"generated from sch 0.0, item 8, block 1"
+4,hhscsL4.csv,sstrm,Sub-stratum,,,,2,23,24,"generated from sch 0.0, item 9, block 1"
+4,hhscsL4.csv,subrnd,Sub-Round,,,,1,25,25,"generated from sch 0.0, item 10, block 1"
+4,hhscsL4.csv,sro,FOD-Sub-Region,,,,4,26,29,"generated from sch 0.0, item 11, block 1"
+4,hhscsL4.csv,suno,Sample SU No.,1,8,,2,30,31,
+4,hhscsL4.csv,sd,Sample Sub-division no.,1,12,,1,32,32,
+4,hhscsL4.csv,sss,Second-stage-stratum no.,1,13,,1,33,33,
+4,hhscsL4.csv,hhd,Sample hhld. No.,1,14,,2,34,35,
+4,hhscsL4.csv,level,Level,,,,2,36,37,"""04"" Generated"
+4,hhscsL4.csv,b6i1,Srl. no. of hospitalisation case,6,1,All,2,38,39,
+4,hhscsL4.csv,b6i2,Srl. no. of member hospitalised,6,2,All,2,40,41,
+4,hhscsL4.csv,b6i3,Age(years),6,3,All,3,42,44,
+4,hhscsL4.csv,b6i4,Age (in days) (only for member of age less than 1 year),6,4,All,3,45,47,
+4,hhscsL4.csv,b6i5,Nature of ailment,6,5,All,2,48,49,
+4,hhscsL4.csv,b6i6,Nature of treatment,6,6,All,1,50,50,
+4,hhscsL4.csv,b6i7,Type of medical institution,6,7,All,1,51,51,
+4,hhscsL4.csv,b6i8,Reason for not availing govt./public hospital,6,8,All,1,52,52,
+4,hhscsL4.csv,b6i9,Type of ward,6,9,All,1,53,53,
+4,hhscsL4.csv,b6i10,When admitted,6,10,All,1,54,54,
+4,hhscsL4.csv,b6i11,When discharged,6,11,All,1,55,55,
+4,hhscsL4.csv,b6i12,Duration of stay in hospital (days),6,12,All,3,56,58,
+4,hhscsL4.csv,b6i13,Surgery,6,13,All,1,59,59,
+4,hhscsL4.csv,b6i14,Medicine,6,14,All,1,60,60,
+4,hhscsL4.csv,b6i15,X-ray/ ECG/ EEG/ Scan,6,15,All,1,61,61,
+4,hhscsL4.csv,b6i16,Other diagnostic tests,6,16,All,1,62,62,
+4,hhscsL4.csv,b6i17,Whether treated on medical advice before hospitalisation,6,17,All,1,63,63,
+4,hhscsL4.csv,b6i18,Nature of treatment,6,18,All,1,64,64,
+4,hhscsL4.csv,b6i19,Level of care,6,19,All,1,65,65,
+4,hhscsL4.csv,b6i20,Duration of treatment (days),6,20,All,3,66,68,
+4,hhscsL4.csv,b6i21,Whether treatment on medical advice continued after discharge,6,21,All,1,69,69,
+4,hhscsL4.csv,b6i22,Nature of treatment,6,22,All,1,70,70,
+4,hhscsL4.csv,b6i23,Level of care,6,23,All,1,71,71,
+4,hhscsL4.csv,b6i24,Duration of treatment (days),6,24,All,3,72,74,
+4,hhscsL4.csv,b7i5,Whether any medical service provided free (fully/partly),7,5,All,1,75,75,
+4,hhscsL4.csv,b7i6,Package component (Rs.),7,6,All,8,76,83,
+4,hhscsL4.csv,b7i7,Doctor's/ surgeon's fee (Rs.),7,7,All,8,84,91,
+4,hhscsL4.csv,b7i8,Medicines (Rs.),7,8,All,8,92,99,
+4,hhscsL4.csv,b7i9,Diagnostic tests (Rs.),7,9,All,8,100,107,
+4,hhscsL4.csv,b7i10,Bed charges (Rs.),7,10,All,8,108,115,
+4,hhscsL4.csv,b7i11,Other medical expenses (Rs.),7,11,All,8,116,123,
+4,hhscsL4.csv,b7i12,Medical expenditure (Rs.): total,7,12,All,8,124,131,
+4,hhscsL4.csv,b7i13,Transport for patient (Rs.),7,13,All,8,132,139,
+4,hhscsL4.csv,b7i14,Other non-medical expenses incurred by the household (Rs.),7,14,All,8,140,147,
+4,hhscsL4.csv,b7i15,Expenditure (Rs.): Total,7,15,All,8,148,155,
+4,hhscsL4.csv,b7i16,Total amount reimbursed by medical insurance company or employer (Rs.),7,16,All,8,156,163,
+4,hhscsL4.csv,b7i17,Major source of finance for expenses,7,17,All,1,164,164,
+4,hhscsL4.csv,b7i18,Place of hospitalisation,7,18,All,1,165,165,
+4,hhscsL4.csv,b7i19,State code for place of treatment,7,19,All,2,166,167,
+4,hhscsL4.csv,b7i20,"Loss of household income ,if any,due to hospitalisation (Rs.)",7,20,All,8,168,175,
+4,hhscsL4.csv,mult,Mult,,,,12,176,187,
+4,hhscsL4.csv,nst,Total no. of FSUs in sub-stratum (Nst),,,,8,188,195,
+4,hhscsL4.csv,nstj,No. of sample FSUs in sub-stratum (nstj),,,,5,196,200,
+4,hhscsL4.csv,subdvsn,Total no. of Sub-Division (D),,,,3,201,203,"Sch. 0.0, block 4.2A, item 3"
+4,hhscsL4.csv,caph,Number of listed households (H),,,,5,204,208,"Sch. 0.0, block 6, col. 4"
+4,hhscsL4.csv,smah,Number of selected households (h),,,,2,209,210,"Sch. 0.0, block 6, col. 5"
+5,hhscsL5.csv,rnd,Round,,,,2,1,2,"""80"" Generated"
+5,hhscsL5.csv,sch,Schedule,,,,3,3,5,"""250"" Generated"
+5,hhscsL5.csv,fsu,FSU Serial No.,,,,5,6,10,"generated from sch 0.0, item 1, block 1"
+5,hhscsL5.csv,samp,Sample,,,,1,11,11,"generated from sch 0.0, item 4, block 1"
+5,hhscsL5.csv,sec,Sector,,,,1,12,12,"generated from sch 0.0, item 5, block 1"
+5,hhscsL5.csv,st,State,,,,2,13,14,first 2 digit of NSS region
+5,hhscsL5.csv,nssreg,NSS-Region,,,,3,15,17,"generated from sch 0.0, item 6, block 1"
+5,hhscsL5.csv,dist,District,,,,2,18,19,"generated from sch 0.0, item 7, block 1"
+5,hhscsL5.csv,strm,Stratum,,,,3,20,22,"generated from sch 0.0, item 8, block 1"
+5,hhscsL5.csv,sstrm,Sub-stratum,,,,2,23,24,"generated from sch 0.0, item 9, block 1"
+5,hhscsL5.csv,subrnd,Sub-Round,,,,1,25,25,"generated from sch 0.0, item 10, block 1"
+5,hhscsL5.csv,sro,FOD-Sub-Region,,,,4,26,29,"generated from sch 0.0, item 11, block 1"
+5,hhscsL5.csv,suno,Sample SU No.,1,8,,2,30,31,
+5,hhscsL5.csv,sd,Sample Sub-division no.,1,12,,1,32,32,
+5,hhscsL5.csv,sss,Second-stage-stratum no.,1,13,,1,33,33,
+5,hhscsL5.csv,hhd,Sample hhld. No.,1,14,,2,34,35,
+5,hhscsL5.csv,level,Level,,,,2,36,37,"""05"" Generated"
+5,hhscsL5.csv,b8i1,Srl. no. of spell of ailment,8,1,All,2,38,39,
+5,hhscsL5.csv,b8i2,Srl. no. of member reporting ailment,8,2,All,2,40,41,
+5,hhscsL5.csv,b8i3,Age(Years),8,3,All,3,42,44,
+5,hhscsL5.csv,b8i4,Age (in days) (only for member of age less than 1 year),8,4,All,3,45,47,
+5,hhscsL5.csv,b8i5,Nature of ailment,8,5,All,2,48,49,
+5,hhscsL5.csv,b8i6,Whether chornic,8,6,All,1,50,50,
+5,hhscsL5.csv,b8i7,Status of ailment,8,7,All,1,51,51,
+5,hhscsL5.csv,b8i8,Total duration of ailment (days),8,8,All,7,52,58,
+5,hhscsL5.csv,b8i9,Nature of treatment,8,9,All,1,59,59,
+5,hhscsL5.csv,b8i10,Whether hospitalised,8,10,All,1,60,60,
+5,hhscsL5.csv,b8i11,Whether treatment taken on medical advice,8,11,All,1,61,61,
+5,hhscsL5.csv,b8i12,Level of care,8,12,All,1,62,62,
+5,hhscsL5.csv,b8i13,Reason for not availing Govt. sources,8,13,All,1,63,63,
+5,hhscsL5.csv,b8i14,Reason for not seeking medical advice,8,14,All,1,64,64,
+5,hhscsL5.csv,b8i15,Whom consulted,8,15,All,1,65,65,
+5,hhscsL5.csv,b9i5,Whether any medical service provided free/partly free,9,5,All,1,66,66,
+5,hhscsL5.csv,b9i6,Surgery,9,6,All,1,67,67,
+5,hhscsL5.csv,b9i7,Medicine received (AYUSH),9,7,All,1,68,68,
+5,hhscsL5.csv,b9i8,Medicine received other than AYUSH,9,8,All,1,69,69,
+5,hhscsL5.csv,b9i9,X-ray/ ECG/ EEG/ Scan,9,9,All,1,70,70,
+5,hhscsL5.csv,b9i10,Other diagnostic tests,9,10,All,1,71,71,
+5,hhscsL5.csv,b9i11,Doctor's/ surgeon's fee (Rs.),9,11,All,8,72,79,
+5,hhscsL5.csv,b9i12,Medicines (Rs.): AYUSH,9,12,All,8,80,87,
+5,hhscsL5.csv,b9i13,Medicines (Rs.): Other than AYUSH,9,13,All,8,88,95,
+5,hhscsL5.csv,b9i14,Diagonistic tests (Rs.),9,14,All,8,96,103,
+5,hhscsL5.csv,b9i15,Other medical expenses (Rs.),9,15,All,8,104,111,
+5,hhscsL5.csv,b9i16,Medical expenditure(Rs.): total,9,16,All,8,112,119,
+5,hhscsL5.csv,b9i17,Transport for patient (Rs.),9,17,All,8,120,127,
+5,hhscsL5.csv,b9i18,Other expenses (Rs.),9,18,All,8,128,135,
+5,hhscsL5.csv,b9i19,Expenditure (Rs.): Total,9,19,All,8,136,143,
+5,hhscsL5.csv,b9i20,Total amount reimbursed by medical insurance company or employer (Rs.),9,20,All,8,144,151,
+5,hhscsL5.csv,b9i21,Major source of finance for expenses,9,21,All,1,152,152,
+5,hhscsL5.csv,b9i22,Place of treatment,9,22,All,1,153,153,
+5,hhscsL5.csv,b9i23,State code for place of treatment,9,23,All,2,154,155,
+5,hhscsL5.csv,b9i24,"Loss of household income, if any due to hospitalisation (Rs.)",9,24,All,8,156,163,
+5,hhscsL5.csv,mult,Mult,,,,12,164,175,
+5,hhscsL5.csv,nst,Total no. of FSUs in sub-stratum (Nst),,,,8,176,183,
+5,hhscsL5.csv,nstj,No. of sample FSUs in sub-stratum (nstj),,,,5,184,188,
+5,hhscsL5.csv,subdvsn,Total no. of Sub-Division (D),,,,3,189,191,"Sch. 0.0, block 4.2A, item 3"
+5,hhscsL5.csv,caph,Number of listed households (H),,,,5,192,196,"Sch. 0.0, block 6, col. 4"
+5,hhscsL5.csv,smah,Number of selected households (h),,,,2,197,198,"Sch. 0.0, block 6, col. 5"
+6,hhscsL6.csv,rnd,Round,,,,2,1,2,"""80"" Generated"
+6,hhscsL6.csv,sch,Schedule,,,,3,3,5,"""250"" Generated"
+6,hhscsL6.csv,fsu,FSU Serial No.,,,,5,6,10,"generated from sch 0.0, item 1, block 1"
+6,hhscsL6.csv,samp,Sample,,,,1,11,11,"generated from sch 0.0, item 4, block 1"
+6,hhscsL6.csv,sec,Sector,,,,1,12,12,"generated from sch 0.0, item 5, block 1"
+6,hhscsL6.csv,st,State,,,,2,13,14,first 2 digit of NSS region
+6,hhscsL6.csv,nssreg,NSS-Region,,,,3,15,17,"generated from sch 0.0, item 6, block 1"
+6,hhscsL6.csv,dist,District,,,,2,18,19,"generated from sch 0.0, item 7, block 1"
+6,hhscsL6.csv,strm,Stratum,,,,3,20,22,"generated from sch 0.0, item 8, block 1"
+6,hhscsL6.csv,sstrm,Sub-stratum,,,,2,23,24,"generated from sch 0.0, item 9, block 1"
+6,hhscsL6.csv,subrnd,Sub-Round,,,,1,25,25,"generated from sch 0.0, item 10, block 1"
+6,hhscsL6.csv,sro,FOD-Sub-Region,,,,4,26,29,"generated from sch 0.0, item 11, block 1"
+6,hhscsL6.csv,suno,Sample SU No.,1,8,,2,30,31,
+6,hhscsL6.csv,sd,Sample Sub-division no.,1,12,,1,32,32,
+6,hhscsL6.csv,sss,Second-stage-stratum no.,1,13,,1,33,33,
+6,hhscsL6.csv,hhd,Sample hhld. No.,1,14,,2,34,35,
+6,hhscsL6.csv,level,Level,,,,2,36,37,"""06"" Generated"
+6,hhscsL6.csv,b10i1,Srl. no. of vaccine,10,1,All,2,38,39,
+6,hhscsL6.csv,b10i2,Srl. no. of  member,10,2,All,2,40,41,
+6,hhscsL6.csv,b10i3,Age(years),10,3,All,3,42,44,
+6,hhscsL6.csv,b10i4,type of vaccine,10,4,All,2,45,46,
+6,hhscsL6.csv,b10i5,Source of vaccination,10,5,All,1,47,47,
+6,hhscsL6.csv,b10i6,Whether expenditure incured on vaccine,10,6,All,1,48,48,
+6,hhscsL6.csv,b10i7,Expenditure on vaccination (Rs.),10,7,All,8,49,56,
+6,hhscsL6.csv,mult,Mult,,,,12,57,68,
+6,hhscsL6.csv,nst,Total no. of FSUs in sub-stratum (Nst),,,,8,69,76,
+6,hhscsL6.csv,nstj,No. of sample FSUs in sub-stratum (nstj),,,,5,77,81,
+6,hhscsL6.csv,subdvsn,Total no. of Sub-Division (D),,,,3,82,84,"Sch. 0.0, block 4.2A, item 3"
+6,hhscsL6.csv,caph,Number of listed households (H),,,,5,85,89,"Sch. 0.0, block 6, col. 4"
+6,hhscsL6.csv,smah,Number of selected households (h),,,,2,90,91,"Sch. 0.0, block 6, col. 5"
+7,hhscsL7.csv,rnd,Round,,,,2,1,2,"""80"" Generated"
+7,hhscsL7.csv,sch,Schedule,,,,3,3,5,"""250"" Generated"
+7,hhscsL7.csv,fsu,FSU Serial No.,,,,5,6,10,"generated from sch 0.0, item 1, block 1"
+7,hhscsL7.csv,samp,Sample,,,,1,11,11,"generated from sch 0.0, item 4, block 1"
+7,hhscsL7.csv,sec,Sector,,,,1,12,12,"generated from sch 0.0, item 5, block 1"
+7,hhscsL7.csv,st,State,,,,2,13,14,first 2 digit of NSS region
+7,hhscsL7.csv,nssreg,NSS-Region,,,,3,15,17,"generated from sch 0.0, item 6, block 1"
+7,hhscsL7.csv,dist,District,,,,2,18,19,"generated from sch 0.0, item 7, block 1"
+7,hhscsL7.csv,strm,Stratum,,,,3,20,22,"generated from sch 0.0, item 8, block 1"
+7,hhscsL7.csv,sstrm,Sub-stratum,,,,2,23,24,"generated from sch 0.0, item 9, block 1"
+7,hhscsL7.csv,subrnd,Sub-Round,,,,1,25,25,"generated from sch 0.0, item 10, block 1"
+7,hhscsL7.csv,sro,FOD-Sub-Region,,,,4,26,29,"generated from sch 0.0, item 11, block 1"
+7,hhscsL7.csv,suno,Sample SU No.,1,8,,2,30,31,
+7,hhscsL7.csv,sd,Sample Sub-division no.,1,12,,1,32,32,
+7,hhscsL7.csv,sss,Second-stage-stratum no.,1,13,,1,33,33,
+7,hhscsL7.csv,hhd,Sample hhld. No.,1,14,,2,34,35,
+7,hhscsL7.csv,level,Level,,,,2,36,37,"""07"" Generated"
+7,hhscsL7.csv,b11c1,Srl. no. of  member,11,All,1,2,38,39,
+7,hhscsL7.csv,b11c2,Age (years ),11,All,2,3,40,42,
+7,hhscsL7.csv,b11c3,Srl. no. of pregnancy,11,All,3,1,43,43,
+7,hhscsL7.csv,b11c4,Major source of receiving ante-natal care,11,All,4,1,44,44,
+7,hhscsL7.csv,b11c5,Nature of ante-natal care,11,All,5,1,45,45,
+7,hhscsL7.csv,b11c6,Expenditure incurred on ante-natal care (Rs.),11,All,6,8,46,53,
+7,hhscsL7.csv,b11c7,Outcome of pregnancy,11,All,7,1,54,54,
+7,hhscsL7.csv,b11c8,Place of delivery/abortion,11,All,8,1,55,55,
+7,hhscsL7.csv,b11c9,Delivery was attended by,11,All,9,1,56,56,
+7,hhscsL7.csv,b11c10,Expenditure on delivery at home(Rs.),11,All,10,8,57,64,
+7,hhscsL7.csv,b11c11,Major source of receiving post-natal care,11,All,11,1,65,65,
+7,hhscsL7.csv,b11c12,Nature of post-natal care,11,All,12,1,66,66,
+7,hhscsL7.csv,b11c13,Expenditure incurred on post-natal care (Rs.),11,All,13,8,67,74,
+7,hhscsL7.csv,mult,Mult,,,,12,75,86,
+7,hhscsL7.csv,nst,Total no. of FSUs in sub-stratum (Nst),,,,8,87,94,
+7,hhscsL7.csv,nstj,No. of sample FSUs in sub-stratum (nstj),,,,5,95,99,
+7,hhscsL7.csv,subdvsn,Total no. of Sub-Division (D),,,,3,100,102,"Sch. 0.0, block 4.2A, item 3"
+7,hhscsL7.csv,caph,Number of listed households (H),,,,5,103,107,"Sch. 0.0, block 6, col. 4"
+7,hhscsL7.csv,smah,Number of selected households (h),,,,2,108,109,"Sch. 0.0, block 6, col. 5"

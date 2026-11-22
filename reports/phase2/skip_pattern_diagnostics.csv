@@ -1,0 +1,4 @@
+question,record_level,response_field,nonblank_responses_outside_documented_eligibility,outside_eligibility_code_counts,interpretation
+hospital_public_nonuse,L4,b6i8,22,"{'2': 10, '6': 5, '1': 3, '4': 2, '3': 1, '9': 1}",Retained and excluded from barrier denominators pending source/skip-pattern review.
+ailment_public_source_nonuse,L5,b8i13,0,{},Retained and excluded from barrier denominators pending source/skip-pattern review.
+ailment_no_medical_advice,L5,b8i14,0,{},Retained and excluded from barrier denominators pending source/skip-pattern review.

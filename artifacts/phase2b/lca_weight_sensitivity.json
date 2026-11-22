@@ -1,0 +1,10 @@
+{
+  "k": 3,
+  "unweighted_vs_weighted_assignment_ari": 0.9655058357805596,
+  "weighted_class_weights": [
+    0.2882017192747766,
+    0.1231604035329943,
+    0.5886378771922305
+  ],
+  "note": "StepMix accepts sample_weight, but this is not full complex-survey estimation (no strata/PSU variance); weighted BIC/AIC are not used for model selection."
+}

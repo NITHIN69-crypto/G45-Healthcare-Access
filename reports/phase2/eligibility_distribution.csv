@@ -1,0 +1,9 @@
+eligible_for_barrier_clustering,barrier_response_count_band,households
+False,0,2118
+False,1,0
+False,2-3,0
+False,4+,0
+True,0,0
+True,1,1910
+True,2-3,1492
+True,4+,322

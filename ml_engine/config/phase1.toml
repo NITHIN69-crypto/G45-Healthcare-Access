@@ -1,0 +1,8 @@
+[paths]
+raw_csv_dir = "data/raw/extracted/CSV_data_household_social_consumption_heaith_Jan_Dec25"
+output_dir = "data/processed/phase1"
+reports_dir = "reports"
+schema_csv = "research/04_VARIABLE_INVENTORY.csv"
+
+[reproducibility]
+seed = 2026

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500"><rect width="100%" height="100%" fill="white"/>
+<text x="450" y="32" text-anchor="middle" font-family="Arial" font-size="21" font-weight="bold">Holdout sensitivity across random splits</text>
+<text x="450" y="56" text-anchor="middle" font-family="Arial" font-size="12" fill="#555">ARI versus reference and validation mean maximum posterior</text>
+<line x1="110" y1="400.0" x2="780" y2="400.0" stroke="#ddd"/><text x="100" y="404.0" text-anchor="end" font-family="Arial" font-size="11">0.0</text>
+<line x1="110" y1="340.0" x2="780" y2="340.0" stroke="#ddd"/><text x="100" y="344.0" text-anchor="end" font-family="Arial" font-size="11">0.2</text>
+<line x1="110" y1="280.0" x2="780" y2="280.0" stroke="#ddd"/><text x="100" y="284.0" text-anchor="end" font-family="Arial" font-size="11">0.4</text>
+<line x1="110" y1="220.0" x2="780" y2="220.0" stroke="#ddd"/><text x="100" y="224.0" text-anchor="end" font-family="Arial" font-size="11">0.6</text>
+<line x1="110" y1="160.0" x2="780" y2="160.0" stroke="#ddd"/><text x="100" y="164.0" text-anchor="end" font-family="Arial" font-size="11">0.8</text>
+<line x1="110" y1="100.0" x2="780" y2="100.0" stroke="#ddd"/><text x="100" y="104.0" text-anchor="end" font-family="Arial" font-size="11">1.0</text>
+<polyline points="110.0,107.1 277.5,100.0 445.0,107.3 612.5,118.0 780.0,119.3" fill="none" stroke="#156082" stroke-width="3"/>
+<text x="790" y="119.3" font-family="Arial" font-size="13" fill="#156082">ARI</text>
+<circle cx="110.0" cy="107.05147867589307" r="4" fill="#156082"/><text x="110.0" y="425" text-anchor="middle" font-family="Arial" font-size="12">1</text>
+<circle cx="277.5" cy="100.0" r="4" fill="#156082"/><text x="277.5" y="425" text-anchor="middle" font-family="Arial" font-size="12">2</text>
+<circle cx="445.0" cy="107.3004582827416" r="4" fill="#156082"/><text x="445.0" y="425" text-anchor="middle" font-family="Arial" font-size="12">3</text>
+<circle cx="612.5" cy="117.97680613636425" r="4" fill="#156082"/><text x="612.5" y="425" text-anchor="middle" font-family="Arial" font-size="12">4</text>
+<circle cx="780.0" cy="119.32179063622527" r="4" fill="#156082"/><text x="780.0" y="425" text-anchor="middle" font-family="Arial" font-size="12">5</text>
+<polyline points="110.0,118.3 277.5,134.4 445.0,119.4 612.5,115.7 780.0,108.5" fill="none" stroke="#e97132" stroke-width="3"/>
+<text x="790" y="108.5" font-family="Arial" font-size="13" fill="#e97132">Mean max posterior</text>
+<circle cx="110.0" cy="118.26464975225417" r="4" fill="#e97132"/><text x="110.0" y="425" text-anchor="middle" font-family="Arial" font-size="12">1</text>
+<circle cx="277.5" cy="134.37822537319897" r="4" fill="#e97132"/><text x="277.5" y="425" text-anchor="middle" font-family="Arial" font-size="12">2</text>
+<circle cx="445.0" cy="119.44805164910434" r="4" fill="#e97132"/><text x="445.0" y="425" text-anchor="middle" font-family="Arial" font-size="12">3</text>
+<circle cx="612.5" cy="115.74219192268816" r="4" fill="#e97132"/><text x="612.5" y="425" text-anchor="middle" font-family="Arial" font-size="12">4</text>
+<circle cx="780.0" cy="108.45046117347795" r="4" fill="#e97132"/><text x="780.0" y="425" text-anchor="middle" font-family="Arial" font-size="12">5</text>
+<text x="445" y="462" text-anchor="middle" font-family="Arial" font-size="13">Holdout split / seed</text>
+</svg>

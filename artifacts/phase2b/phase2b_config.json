@@ -1,0 +1,22 @@
+{
+  "seed": 2026,
+  "subsample_repeats": 5,
+  "lca_max_classes": 6,
+  "lca_n_init": 10,
+  "lca_max_iter": 2500,
+  "barrier_core": [
+    "service_unavailability",
+    "quality_or_doctor_unavailability",
+    "facility_too_far",
+    "long_wait",
+    "financial_constraint"
+  ],
+  "candidate_k_range": [
+    2,
+    6
+  ],
+  "minimum_cluster_share": 0.05,
+  "minimum_stability_ari": 0.7,
+  "lca_relative_entropy_min": 0.6,
+  "weighting": "unweighted clustering; survey-weight profile summaries; StepMix weighted sensitivity only"
+}

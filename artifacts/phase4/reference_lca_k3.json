@@ -1,0 +1,97 @@
+{
+  "artifact_schema_version": "1.0",
+  "model_name": "StepMix binary latent class analysis",
+  "model_version": "g45-phase2b-lca-k3-reference-v1",
+  "status": "provisional_research_reference",
+  "class_count": 3,
+  "training_cohort_n": 3724,
+  "features": [
+    "barrier_reported_service_unavailability",
+    "barrier_reported_quality_or_doctor_unavailability",
+    "barrier_reported_facility_too_far",
+    "barrier_reported_long_wait",
+    "barrier_reported_financial_constraint"
+  ],
+  "feature_representation": "observed eligible household presence flags from L4 b6i8 and L5 b8i13 reason codes",
+  "preprocessing": {
+    "type": "binary indicator ordering only",
+    "imputation": "none; incomplete/ineligible rows are outside scope",
+    "scaling": "none",
+    "missing_response": "reject; never treated as zero"
+  },
+  "class_priors": [
+    0.09622230027727621,
+    0.6433689152015565,
+    0.2604087845211672
+  ],
+  "class_prior_recovery": "mean of saved StepMix posterior responsibilities because model weights_ was not serialized",
+  "conditional_response_probabilities": [
+    [
+      1e-15,
+      0.07005763253841232,
+      0.023011658582749207,
+      0.9999999997895671,
+      0.00032352173294716185
+    ],
+    [
+      0.19203492915636175,
+      0.10022477735426755,
+      0.13092714429382496,
+      0.0673578804432727,
+      0.007877647811637994
+    ],
+    [
+      0.09579965229690211,
+      0.9999996605244501,
+      0.009348411049303451,
+      0.0415414405670207,
+      1.0324015356993194e-05
+    ]
+  ],
+  "classes": [
+    {
+      "code": "1",
+      "label": "Long-wait-predominant reported pattern"
+    },
+    {
+      "code": "2",
+      "label": "Diffuse multi-reason reported pattern"
+    },
+    {
+      "code": "3",
+      "label": "Quality/doctor-unavailability-predominant reported pattern"
+    }
+  ],
+  "limitations": [
+    "Applies only to rural Maharashtra households with complete keys and an observed eligible barrier reason (reference n=3,724).",
+    "Research profile, not a validated population category or clinical/operational decision rule.",
+    "Not applicable to households without observed eligible barrier responses; missing/ineligible is not barrier absence.",
+    "External validation is outstanding; service-unavailability and facility-distance local dependence remains."
+  ],
+  "validation": {
+    "holdout_ari_mean": 0.9655663108458505,
+    "holdout_ari_sd": 0.024,
+    "mean_validation_max_posterior": 0.936,
+    "external_validation": "not performed",
+    "local_dependence": "service unavailability / facility too far remains significant"
+  },
+  "reconstruction_check": {
+    "method": "Bernoulli mixture posterior reconstructed and compared row-wise with saved posterior assignments",
+    "n": 3724,
+    "max_absolute_posterior_error": 1.932075313182402e-06,
+    "mean_absolute_posterior_error": 2.845557428659225e-07,
+    "hard_class_labels_match": true
+  },
+  "source_sha256": {
+    "conditional_probabilities": "e866569b159024a99a49e73c24e59fc068166a7f9b33bedf846f0f9b7d92f12d",
+    "posterior_assignments": "66de893b5beacd0fe9c30f4b93d3edee04561fef4749e9aa2f6c66015140fd2d"
+  },
+  "library_versions": {
+    "python": "3.12",
+    "stepmix": "3.0.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.9.1"
+  },
+  "privacy": "Aggregate inference parameters only; no household keys, rows, or original survey data are embedded."
+}

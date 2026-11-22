@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500"><rect width="100%" height="100%" fill="white"/>
+<text x="450" y="32" text-anchor="middle" font-family="Arial" font-size="21" font-weight="bold">K-Means k=5 weighted prevalence</text>
+<text x="450" y="56" text-anchor="middle" font-family="Arial" font-size="12" fill="#555">Survey-weighted descriptive shares (%)</text>
+<line x1="75" y1="420" x2="870" y2="420" stroke="#444"/>
+<line x1="75" y1="90" x2="75" y2="420" stroke="#444"/>
+<text x="20" y="250" transform="rotate(-90 20 250)" font-family="Arial" font-size="13">Proportion / score</text>
+<rect x="105.2" y="387.4" width="98.6" height="32.6" fill="#3977a8"/>
+<text x="154.5" y="440" text-anchor="middle" font-family="Arial" font-size="12">Cluster 0</text>
+<text x="154.5" y="382.4" text-anchor="middle" font-family="Arial" font-size="11">9.89</text>
+<rect x="264.2" y="262.3" width="98.6" height="157.7" fill="#3977a8"/>
+<text x="313.5" y="440" text-anchor="middle" font-family="Arial" font-size="12">Cluster 1</text>
+<text x="313.5" y="257.3" text-anchor="middle" font-family="Arial" font-size="11">47.79</text>
+<rect x="423.2" y="334.9" width="98.6" height="85.1" fill="#3977a8"/>
+<text x="472.5" y="440" text-anchor="middle" font-family="Arial" font-size="12">Cluster 2</text>
+<text x="472.5" y="329.9" text-anchor="middle" font-family="Arial" font-size="11">25.78</text>
+<rect x="582.2" y="376.2" width="98.6" height="43.8" fill="#3977a8"/>
+<text x="631.5" y="440" text-anchor="middle" font-family="Arial" font-size="12">Cluster 3</text>
+<text x="631.5" y="371.2" text-anchor="middle" font-family="Arial" font-size="11">13.29</text>
+<rect x="741.2" y="409.2" width="98.6" height="10.8" fill="#3977a8"/>
+<text x="790.5" y="440" text-anchor="middle" font-family="Arial" font-size="12">Cluster 4</text>
+<text x="790.5" y="404.2" text-anchor="middle" font-family="Arial" font-size="11">3.26</text>
+</svg>

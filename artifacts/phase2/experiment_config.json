@@ -1,0 +1,43 @@
+{
+  "seed": 2026,
+  "repeats": 5,
+  "silhouette_sample": 350,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cohort_stats": {
+    "india_households": 139732,
+    "maharashtra_households": 11151,
+    "maharashtra_rural_households": 5842,
+    "complete_key_households": 5834,
+    "incomplete_key_households": 8,
+    "duplicate_complete_keys": 0
+  },
+  "analytical_n": 3724,
+  "numeric_features": [
+    "barrier_share_service_unavailability",
+    "barrier_share_quality_or_doctor_unavailability",
+    "barrier_share_facility_too_far",
+    "barrier_share_long_wait",
+    "barrier_share_financial_constraint",
+    "barrier_share_trusted_provider_preference",
+    "barrier_share_other_reason",
+    "log1p_hospitalisation_episodes",
+    "log1p_ailment_spells",
+    "log1p_household_size",
+    "log1p_monthly_consumption",
+    "log_hospital_total_cost_per_episode",
+    "log_ailment_total_cost_per_spell",
+    "log_hospital_transport_cost_per_episode",
+    "log_ailment_transport_cost_per_spell"
+  ],
+  "categorical_features": [
+    "social_group_category",
+    "household_type_category"
+  ],
+  "numeric_imputation": "median",
+  "numeric_scaling": "median/IQR robust scaling, clipped +/-5",
+  "categorical_missing": "explicit __not_observed__",
+  "gamma": 0.4647325753101575,
+  "selected_solution": null,
+  "hdbscan_status": "skipped: optional package 'hdbscan' is not installed"
+}

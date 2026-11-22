@@ -1,0 +1,7 @@
+level,incomplete_L1_keys,unmatched_complete_child_keys,unmatched_complete_keys_sharing_other_15_fields_with_incomplete_L1,unmatched_complete_keys_without_partial_candidate,incomplete_child_keys_sharing_other_15_fields_with_incomplete_L1,status
+2,854,857,854,3,0,diagnostic_only_no_partial_key_links_created
+3,854,0,0,0,20,diagnostic_only_no_partial_key_links_created
+4,854,627,627,0,0,diagnostic_only_no_partial_key_links_created
+5,854,0,0,0,330,diagnostic_only_no_partial_key_links_created
+6,854,366,366,0,0,diagnostic_only_no_partial_key_links_created
+7,854,0,0,0,234,diagnostic_only_no_partial_key_links_created

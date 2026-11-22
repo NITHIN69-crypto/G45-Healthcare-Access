@@ -1,0 +1,13 @@
+{
+  "sensitivity": "drop_facility_too_far",
+  "n": 3724,
+  "k": 3,
+  "converged": false,
+  "iterations": 2500,
+  "bic": 11163.437725457416,
+  "aic": 11076.321974519858,
+  "relative_entropy": 0.6618568282481332,
+  "ari_to_reference": 0.923964116442034,
+  "indicator_dropped": "facility_too_far",
+  "interpretation": "diagnostic only; reduced indicator set is not directly information-criterion comparable"
+}

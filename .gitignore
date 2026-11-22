@@ -1,0 +1,52 @@
+# Local secrets/configuration. Keep only the non-secret template.
+.env*
+!.env.example
+.secrets/
+secrets/
+credentials/
+credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python environments, caches, logs and temporary output.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+*.tmp
+
+# Frontend build/dependency output.
+node_modules/
+frontend/dist/
+frontend/build/
+coverage/
+
+# Local databases and transient database files.
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.sqlite-journal
+
+# Restricted/source household data and row-level derivatives.
+data/raw/
+data/interim/
+data/processed/
+**/*assignments*.csv*
+**/*household*master*.csv*
+**/*household*feature*.csv*
+reports/phase3/classification_uncertainty.csv
+
+# Temporary/editor files.
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini

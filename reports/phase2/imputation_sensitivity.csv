@@ -1,0 +1,3 @@
+model,k,imputation,ari_vs_median_imputation,silhouette_mean_imputation,median_silhouette
+kmeans,3,mean,0.5237017323781104,0.17024514056862658,0.17468897749423384
+kprototypes,3,mean,0.5279295375406664,0.16548582141502957,0.16954164831510862

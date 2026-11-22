@@ -1,0 +1,7 @@
+level,source_records,complete_key_records,exact_cohort_linked_records,rural_complete_key_records_not_linked_exactly,complete_key_records_not_linked_exactly,incomplete_key_records,rural_incomplete_key_records,partial_candidates_to_incomplete_cohort_records
+L2,651732,651732,28612,30,30,0,0,30
+L3,3936,3916,166,0,0,20,0,0
+L4,121584,121584,5608,8,8,0,0,8
+L5,96277,95757,3863,0,0,520,9,9
+L6,167051,167051,7140,10,10,0,0,10
+L7,37557,37319,1585,0,0,238,2,2

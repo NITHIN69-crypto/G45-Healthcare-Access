@@ -1,0 +1,11 @@
+feature,representation,observed_n,missing_n,variance,mean,positive_households,positive_pct
+barrier_share_service_unavailability,household proportion,3724,0,0.085126537519681,0.11271278175816307,553,14.849624060150376
+barrier_share_quality_or_doctor_unavailability,household proportion,3724,0,0.18004308807858313,0.2816954743847869,1235,33.16326530612245
+barrier_share_facility_too_far,household proportion,3724,0,0.05678948646173045,0.06960811409321076,331,8.88829215896885
+barrier_share_long_wait,household proportion,3724,0,0.09822252827535533,0.12473935689564046,560,15.037593984962406
+barrier_share_financial_constraint,household proportion,3724,0,0.003652935725329384,0.004117436448263515,19,0.5102040816326531
+barrier_reported_service_unavailability,household presence/absence,3724,0,0.12644510712872406,0.14849624060150377,553,14.849624060150376
+barrier_reported_quality_or_doctor_unavailability,household presence/absence,3724,0,0.22165243648479796,0.33163265306122447,1235,33.16326530612245
+barrier_reported_facility_too_far,household presence/absence,3724,0,0.0809827478393698,0.08888292158968851,331,8.88829215896885
+barrier_reported_long_wait,household presence/absence,3724,0,0.12776301656396633,0.15037593984962405,560,15.037593984962406
+barrier_reported_financial_constraint,household presence/absence,3724,0,0.00507600999583507,0.00510204081632653,19,0.5102040816326531

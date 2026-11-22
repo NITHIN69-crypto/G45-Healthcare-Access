@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="30" font-family="Arial" font-size="18" font-weight="bold">Eligible-sample feature medians</text>
+<text x="20" y="71" font-family="Arial" font-size="12">barrier_share_service_unavailability</text>
+<rect x="300" y="55" width="0.0" height="22" fill="#2878a5"/>
+<text x="305.0" y="71" font-family="Arial" font-size="12">0.00</text>
+<text x="20" y="103" font-family="Arial" font-size="12">barrier_share_quality_or_doctor_unavailability</text>
+<rect x="300" y="87" width="0.0" height="22" fill="#2878a5"/>
+<text x="305.0" y="103" font-family="Arial" font-size="12">0.00</text>
+<text x="20" y="135" font-family="Arial" font-size="12">barrier_share_facility_too_far</text>
+<rect x="300" y="119" width="0.0" height="22" fill="#2878a5"/>
+<text x="305.0" y="135" font-family="Arial" font-size="12">0.00</text>
+<text x="20" y="167" font-family="Arial" font-size="12">barrier_share_long_wait</text>
+<rect x="300" y="151" width="0.0" height="22" fill="#2878a5"/>
+<text x="305.0" y="167" font-family="Arial" font-size="12">0.00</text>
+<text x="20" y="199" font-family="Arial" font-size="12">barrier_share_financial_constraint</text>
+<rect x="300" y="183" width="0.0" height="22" fill="#2878a5"/>
+<text x="305.0" y="199" font-family="Arial" font-size="12">0.00</text>
+<text x="20" y="231" font-family="Arial" font-size="12">barrier_share_trusted_provider_preference</text>
+<rect x="300" y="215" width="0.0" height="22" fill="#2878a5"/>
+<text x="305.0" y="231" font-family="Arial" font-size="12">0.00</text>
+<text x="20" y="263" font-family="Arial" font-size="12">barrier_share_other_reason</text>
+<rect x="300" y="247" width="0.0" height="22" fill="#2878a5"/>
+<text x="305.0" y="263" font-family="Arial" font-size="12">0.00</text>
+<text x="20" y="295" font-family="Arial" font-size="12">log1p_hospitalisation_episodes</text>
+<rect x="300" y="279" width="40.8" height="22" fill="#2878a5"/>
+<text x="345.8" y="295" font-family="Arial" font-size="12">0.69</text>
+<text x="20" y="327" font-family="Arial" font-size="12">log1p_ailment_spells</text>
+<rect x="300" y="311" width="40.8" height="22" fill="#2878a5"/>
+<text x="345.8" y="327" font-family="Arial" font-size="12">0.69</text>
+<text x="20" y="359" font-family="Arial" font-size="12">log1p_household_size</text>
+<rect x="300" y="343" width="105.5" height="22" fill="#2878a5"/>
+<text x="410.5" y="359" font-family="Arial" font-size="12">1.79</text>
+<text x="20" y="391" font-family="Arial" font-size="12">log1p_monthly_consumption</text>
+<rect x="300" y="375" width="558.7" height="22" fill="#2878a5"/>
+<text x="850.0" y="391" font-family="Arial" font-size="12">9.49</text>
+<text x="20" y="423" font-family="Arial" font-size="12">log_hospital_total_cost_per_episode</text>
+<rect x="300" y="407" width="600.0" height="22" fill="#2878a5"/>
+<text x="850.0" y="423" font-family="Arial" font-size="12">10.19</text>
+<text x="20" y="455" font-family="Arial" font-size="12">log_ailment_total_cost_per_spell</text>
+<rect x="300" y="439" width="393.6" height="22" fill="#2878a5"/>
+<text x="698.6" y="455" font-family="Arial" font-size="12">6.69</text>
+<text x="20" y="487" font-family="Arial" font-size="12">log_hospital_transport_cost_per_episode</text>
+<rect x="300" y="471" width="397.2" height="22" fill="#2878a5"/>
+<text x="702.2" y="487" font-family="Arial" font-size="12">6.75</text>
+<text x="20" y="519" font-family="Arial" font-size="12">log_ailment_transport_cost_per_spell</text>
+<rect x="300" y="503" width="0.0" height="22" fill="#2878a5"/>
+<text x="305.0" y="519" font-family="Arial" font-size="12">0.00</text>
+</svg>

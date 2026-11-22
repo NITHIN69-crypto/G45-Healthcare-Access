@@ -1,0 +1,6 @@
+model_name,param,variable,0
+binary,pis,barrier_reported_facility_too_far,0.08888292158968851
+binary,pis,barrier_reported_financial_constraint,0.00510204081632653
+binary,pis,barrier_reported_long_wait,0.15037593984962405
+binary,pis,barrier_reported_quality_or_doctor_unavailability,0.33163265306122447
+binary,pis,barrier_reported_service_unavailability,0.14849624060150377

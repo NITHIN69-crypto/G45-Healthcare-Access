@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1158">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="30" font-family="Arial" font-size="18" font-weight="bold">Eligible households by district</text>
+<text x="20" y="71" font-family="Arial" font-size="12">01</text>
+<rect x="300" y="55" width="140.8" height="22" fill="#2878a5"/>
+<text x="445.8" y="71" font-family="Arial" font-size="12">65.00</text>
+<text x="20" y="103" font-family="Arial" font-size="12">02</text>
+<rect x="300" y="87" width="199.3" height="22" fill="#2878a5"/>
+<text x="504.3" y="103" font-family="Arial" font-size="12">92.00</text>
+<text x="20" y="135" font-family="Arial" font-size="12">03</text>
+<rect x="300" y="119" width="394.2" height="22" fill="#2878a5"/>
+<text x="699.2" y="135" font-family="Arial" font-size="12">182.00</text>
+<text x="20" y="167" font-family="Arial" font-size="12">04</text>
+<rect x="300" y="151" width="262.1" height="22" fill="#2878a5"/>
+<text x="567.1" y="167" font-family="Arial" font-size="12">121.00</text>
+<text x="20" y="199" font-family="Arial" font-size="12">05</text>
+<rect x="300" y="183" width="86.6" height="22" fill="#2878a5"/>
+<text x="391.6" y="199" font-family="Arial" font-size="12">40.00</text>
+<text x="20" y="231" font-family="Arial" font-size="12">06</text>
+<rect x="300" y="215" width="101.8" height="22" fill="#2878a5"/>
+<text x="406.8" y="231" font-family="Arial" font-size="12">47.00</text>
+<text x="20" y="263" font-family="Arial" font-size="12">07</text>
+<rect x="300" y="247" width="283.8" height="22" fill="#2878a5"/>
+<text x="588.8" y="263" font-family="Arial" font-size="12">131.00</text>
+<text x="20" y="295" font-family="Arial" font-size="12">08</text>
+<rect x="300" y="279" width="114.8" height="22" fill="#2878a5"/>
+<text x="419.8" y="295" font-family="Arial" font-size="12">53.00</text>
+<text x="20" y="327" font-family="Arial" font-size="12">09</text>
+<rect x="300" y="311" width="177.6" height="22" fill="#2878a5"/>
+<text x="482.6" y="327" font-family="Arial" font-size="12">82.00</text>
+<text x="20" y="359" font-family="Arial" font-size="12">10</text>
+<rect x="300" y="343" width="143.0" height="22" fill="#2878a5"/>
+<text x="448.0" y="359" font-family="Arial" font-size="12">66.00</text>
+<text x="20" y="391" font-family="Arial" font-size="12">11</text>
+<rect x="300" y="375" width="143.0" height="22" fill="#2878a5"/>
+<text x="448.0" y="391" font-family="Arial" font-size="12">66.00</text>
+<text x="20" y="423" font-family="Arial" font-size="12">12</text>
+<rect x="300" y="407" width="32.5" height="22" fill="#2878a5"/>
+<text x="337.5" y="423" font-family="Arial" font-size="12">15.00</text>
+<text x="20" y="455" font-family="Arial" font-size="12">13</text>
+<rect x="300" y="439" width="104.0" height="22" fill="#2878a5"/>
+<text x="409.0" y="455" font-family="Arial" font-size="12">48.00</text>
+<text x="20" y="487" font-family="Arial" font-size="12">14</text>
+<rect x="300" y="471" width="303.2" height="22" fill="#2878a5"/>
+<text x="608.2" y="487" font-family="Arial" font-size="12">140.00</text>
+<text x="20" y="519" font-family="Arial" font-size="12">15</text>
+<rect x="300" y="503" width="296.8" height="22" fill="#2878a5"/>
+<text x="601.8" y="519" font-family="Arial" font-size="12">137.00</text>
+<text x="20" y="551" font-family="Arial" font-size="12">16</text>
+<rect x="300" y="535" width="130.0" height="22" fill="#2878a5"/>
+<text x="435.0" y="551" font-family="Arial" font-size="12">60.00</text>
+<text x="20" y="583" font-family="Arial" font-size="12">17</text>
+<rect x="300" y="567" width="162.5" height="22" fill="#2878a5"/>
+<text x="467.5" y="583" font-family="Arial" font-size="12">75.00</text>
+<text x="20" y="615" font-family="Arial" font-size="12">18</text>
+<rect x="300" y="599" width="192.8" height="22" fill="#2878a5"/>
+<text x="497.8" y="615" font-family="Arial" font-size="12">89.00</text>
+<text x="20" y="647" font-family="Arial" font-size="12">19</text>
+<rect x="300" y="631" width="262.1" height="22" fill="#2878a5"/>
+<text x="567.1" y="647" font-family="Arial" font-size="12">121.00</text>
+<text x="20" y="679" font-family="Arial" font-size="12">20</text>
+<rect x="300" y="663" width="485.2" height="22" fill="#2878a5"/>
+<text x="790.2" y="679" font-family="Arial" font-size="12">224.00</text>
+<text x="20" y="711" font-family="Arial" font-size="12">21</text>
+<rect x="300" y="695" width="121.3" height="22" fill="#2878a5"/>
+<text x="426.3" y="711" font-family="Arial" font-size="12">56.00</text>
+<text x="20" y="743" font-family="Arial" font-size="12">24</text>
+<rect x="300" y="727" width="158.1" height="22" fill="#2878a5"/>
+<text x="463.1" y="743" font-family="Arial" font-size="12">73.00</text>
+<text x="20" y="775" font-family="Arial" font-size="12">25</text>
+<rect x="300" y="759" width="552.3" height="22" fill="#2878a5"/>
+<text x="850.0" y="775" font-family="Arial" font-size="12">255.00</text>
+<text x="20" y="807" font-family="Arial" font-size="12">26</text>
+<rect x="300" y="791" width="600.0" height="22" fill="#2878a5"/>
+<text x="850.0" y="807" font-family="Arial" font-size="12">277.00</text>
+<text x="20" y="839" font-family="Arial" font-size="12">27</text>
+<rect x="300" y="823" width="290.3" height="22" fill="#2878a5"/>
+<text x="595.3" y="839" font-family="Arial" font-size="12">134.00</text>
+<text x="20" y="871" font-family="Arial" font-size="12">28</text>
+<rect x="300" y="855" width="205.8" height="22" fill="#2878a5"/>
+<text x="510.8" y="871" font-family="Arial" font-size="12">95.00</text>
+<text x="20" y="903" font-family="Arial" font-size="12">29</text>
+<rect x="300" y="887" width="171.1" height="22" fill="#2878a5"/>
+<text x="476.1" y="903" font-family="Arial" font-size="12">79.00</text>
+<text x="20" y="935" font-family="Arial" font-size="12">30</text>
+<rect x="300" y="919" width="418.1" height="22" fill="#2878a5"/>
+<text x="723.1" y="935" font-family="Arial" font-size="12">193.00</text>
+<text x="20" y="967" font-family="Arial" font-size="12">31</text>
+<rect x="300" y="951" width="335.7" height="22" fill="#2878a5"/>
+<text x="640.7" y="967" font-family="Arial" font-size="12">155.00</text>
+<text x="20" y="999" font-family="Arial" font-size="12">32</text>
+<rect x="300" y="983" width="162.5" height="22" fill="#2878a5"/>
+<text x="467.5" y="999" font-family="Arial" font-size="12">75.00</text>
+<text x="20" y="1031" font-family="Arial" font-size="12">33</text>
+<rect x="300" y="1015" width="125.6" height="22" fill="#2878a5"/>
+<text x="430.6" y="1031" font-family="Arial" font-size="12">58.00</text>
+<text x="20" y="1063" font-family="Arial" font-size="12">34</text>
+<rect x="300" y="1047" width="470.0" height="22" fill="#2878a5"/>
+<text x="775.0" y="1063" font-family="Arial" font-size="12">217.00</text>
+<text x="20" y="1095" font-family="Arial" font-size="12">35</text>
+<rect x="300" y="1079" width="309.7" height="22" fill="#2878a5"/>
+<text x="614.7" y="1095" font-family="Arial" font-size="12">143.00</text>
+<text x="20" y="1127" font-family="Arial" font-size="12">36</text>
+<rect x="300" y="1111" width="130.0" height="22" fill="#2878a5"/>
+<text x="435.0" y="1127" font-family="Arial" font-size="12">60.00</text>
+</svg>

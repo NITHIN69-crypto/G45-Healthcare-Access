@@ -1,0 +1,12 @@
+.venv
+.git
+.env
+.data
+**/__pycache__
+**/*.pyc
+**/tests
+**/artifacts/phase2
+**/artifacts/phase2b
+**/data/raw
+**/data/processed
+**/data/documentation

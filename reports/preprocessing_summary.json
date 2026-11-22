@@ -1,0 +1,31 @@
+{
+  "pipeline_version": "1.0.0",
+  "run_utc": "2026-11-22T12:17:23.925224+00:00",
+  "records_by_level": {
+    "L1": 139732,
+    "L2": 651732,
+    "L3": 3936,
+    "L4": 121584,
+    "L5": 96277,
+    "L6": 167051,
+    "L7": 37557
+  },
+  "household_master_rows": 139732,
+  "feature_matrix_rows": 139732,
+  "source_missing_policy": "CSV blank strings retained; blank conditional barrier answers are not recoded as no; aggregates use observed nonblank answer denominators",
+  "linkage_policy": "complete 16-field key exact match only; incomplete, unmatched, and duplicate-identifier child records written to unresolved/; no partial-key imputation",
+  "duplicate_policy": "first grain-identifier row is used for feature aggregation; later repeated identifiers are reported and preserved in unresolved output",
+  "weights": "survey_weight = L1.mult / 100 per official data user README; original mult retained",
+  "created_outputs": [
+    "data/processed/phase1/validated_household_master.csv.gz",
+    "data/processed/phase1/household_feature_matrix.csv.gz",
+    "data/processed/phase1/unresolved/L*_unresolved_records.csv.gz",
+    "reports/data_quality_report.csv",
+    "reports/missingness_report.csv",
+    "reports/household_linkage_report.csv",
+    "reports/partial_key_diagnostic.csv",
+    "reports/invalid_code_report.csv",
+    "reports/feature_dictionary.csv"
+  ],
+  "no_clustering_or_model_training": true
+}

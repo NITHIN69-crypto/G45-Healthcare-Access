@@ -1,0 +1,11 @@
+feature,definition,source,denominator,aggregation,limitations
+survey_weight,Documented household multiplier divided by 100,L1.mult,household sample record,numeric conversion only,Use with survey design; not a standalone design-based variance estimator
+household_size_numeric,Reported household size,L1.hhsz,L1 household,numeric conversion only,Original value retained in master
+monthly_household_consumption_numeric,Usual household consumer expenditure per month (Rs.),L1.umce,L1 household,numeric conversion only,"Socioeconomic context, not a direct access barrier"
+hospitalisation_episode_count,Number of L4 hospitalisation records linked by complete exact household key,L4 rows,linked complete-key households,count episodes,Unresolved or incomplete keys remain missing in this aggregate; their records are retained separately
+ailment_spell_count,Number of L5 ailment spell records linked by complete exact household key,L5 rows,linked complete-key households,count spells,Does not mean an unreported household had no illness
+*_answered_count,Number of nonblank responses for a conditional reason question,L4.b6i8; L5.b8i13/b8i14; L3.b4c8,observed nonblank responses only,count by household,Not a population eligibility count; skip-pattern eligibility is not fully inferable from CSV alone
+*_reason_*_share,Share of answered reason records coded to the named reason,L4.b6i8; L5.b8i13/b8i14; L3.b4c8,corresponding answered_count,category count / nonblank answer count,Missing when no nonblank response; never treated as no barrier
+transport expenditure sums,Sum of recorded transport expense among linked records with numeric values,L4.b7i13; L5.b9i17,numeric event records in *_observed_count,"sum, min_count=1",Cost is not equivalent to a transportation barrier
+objective_distance_to_facility,"Not created: survey contains reported distance-related reasons, not coordinates or measured distance",external facility/geography data required,not available,not applicable,Do not describe reported barriers as objective geographic accessibility
+transport_availability / travel_time / facility_capacity,Not created: these measures are absent from NSS CSVs,"external facility, route and transport data required",not available,not applicable,External sources require date/license/joinability review
