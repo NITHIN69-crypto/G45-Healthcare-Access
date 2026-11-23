@@ -1,0 +1,24 @@
+import { ArrowDownRight, ArrowUpRight, Layers3, ShieldCheck, Sparkles } from 'lucide-react'
+import { motion } from 'motion/react'
+import { Link } from 'react-router-dom'
+import { PredictionWorkspace } from '../components/PredictionWorkspace'
+import { SignalNetwork } from '../components/SignalNetwork'
+import { Section, SectionHeader } from '../components/Section'
+import { StatePanel } from '../components/StatePanel'
+import { useReducedMotion, useRemoteData } from '../hooks'
+import { api } from '../services/api/client'
+import { formatCount, formatDate, formatPercent } from '../utils'
+
+export function HomePage() {
+  const reduced = useReducedMotion()
+  const summary = useRemoteData(api.summary)
+  const data = summary.data
+  return <div className="home-page">
+    <section className="hero-section"><div className="hero-copy"><span className="eyebrow accent-text"><span className="live-dot" /> G45 / HEALTHCARE ACCESS INTELLIGENCE</span><motion.h1 initial={{ opacity: 0, y: reduced ? 0 : 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduced ? 0 : 0.7, delay: 0.08 }}>Understand the barriers.<br /><em>Improve access to care.</em></motion.h1><motion.p className="hero-lede" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: reduced ? 0 : 0.6, delay: 0.35 }}>An intelligent research platform that identifies patterns of healthcare access barriers among rural households.</motion.p><div className="hero-actions"><Link to="/clusters" className="button button-primary">Explore the live profiles <ArrowUpRight size={16} /></Link><Link to="/research" className="button button-quiet">Explore research <ArrowDownRight size={16} /></Link></div><div className="hero-footnote"><span className="mono">{data?.survey_name ?? 'LIVE API / AGGREGATE DATA UNAVAILABLE'}</span><span>{data?.interpretation_notice ?? 'No research values are substituted while aggregate data is unavailable.'}</span></div></div><SignalNetwork /></section>
+    <section className="signal-strip"><div className="signal-strip-label"><span className="mono">LIVE DASHBOARD / SUMMARY</span><span>{summary.state === 'ready' ? 'Verified research information' : summary.state === 'loading' ? 'Loading aggregate data' : 'Aggregate data unavailable'}</span></div><div className="strip-stat"><span className="mono">01</span><strong>{formatCount(data?.analytical_cohort_size)}</strong><small>Rural household cohort</small></div><div className="strip-stat"><span className="mono">02</span><strong>{formatCount(data?.eligible_clustering_population)}</strong><small>Eligible observed-response population</small></div><div className="strip-stat"><span className="mono">03</span><strong>{data?.provisional_class_count ?? '—'}</strong><small>Provisional classes · last run {formatDate(data?.last_experiment_date)}</small></div></section>
+    {summary.state !== 'ready' && <div className="home-api-state"><StatePanel state={summary.state} title="The homepage is ready for live dashboard data" description="Connect the seeded FastAPI service to replace the live values above. No research numbers are substituted in its absence." onRetry={summary.retry} /></div>}
+    <PredictionWorkspace />
+    <Section className="home-why"><SectionHeader index="02" eyebrow="WHY G45" title="Make the invisible legible." copy="Access barriers are rarely one thing. G45 turns observed response patterns into a language that can support better questions, better planning, and better care conversations." /><div className="why-grid"><div className="why-feature"><div className="icon-box"><Sparkles size={18} /></div><h3>Pattern, not prediction theatre.</h3><p>The reference model groups similar reported barrier patterns. It does not forecast future healthcare outcomes.</p><Link to="/clusters" className="text-link">See the live profiles <ArrowUpRight size={14} /></Link></div><div className="why-feature"><div className="icon-box"><Layers3 size={18} /></div><h3>Research, with the caveats intact.</h3><p>Technical methodology lives in the open: eligible population, validation status, and what the survey cannot independently establish.</p><Link to="/model-insights" className="text-link">Read model insights <ArrowUpRight size={14} /></Link></div><div className="why-feature feature-dark"><div className="icon-box"><ShieldCheck size={18} /></div><h3>Useful without overclaiming.</h3><p>Planning suggestions are labelled as suggestions. Evidence boundaries are part of the product, not hidden in a footer.</p><Link to="/interventions" className="text-link">Explore planning considerations <ArrowUpRight size={14} /></Link></div></div></Section>
+    <section className="home-cta"><div><span className="eyebrow accent-text">A RESPONSIBLE START</span><h2>Every barrier profile begins with an honest question.</h2></div><Link to="/research" className="button button-primary">Read the research frame <ArrowUpRight size={16} /></Link></section>
+  </div>
+}
