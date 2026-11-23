@@ -16,13 +16,13 @@ From the project root in PowerShell:
 
 2. Copy `.env.example` to `.env` and set `G45_API_KEY` to a long random local value. The `.env` file and SQLite database are ignored by Git.
 
-3. Apply numbered SQL migrations and seed verified aggregate Phase 2B/3 results:
+3. Seed verified aggregate Phase 2B/3 results explicitly when the required local research artifacts are available:
 
    ```powershell
    .\.venv\Scripts\python.exe -m backend.app.seed
    ```
 
-   Initialization is also performed by the API lifespan, so the first server start creates the database and imports the aggregate results automatically. Re-running the seed is safe; it does not duplicate the versioned research records.
+   This command applies any pending SQLite migrations and then loads the aggregate research records. It requires the approved local research artifacts used by the seed path, including the ignored Phase 2B assignment export. Re-running the seed is safe; it does not duplicate the versioned research records.
 
 4. Start the API:
 
@@ -30,19 +30,19 @@ From the project root in PowerShell:
    .\.venv\Scripts\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --reload
    ```
 
-   Open [Swagger](http://127.0.0.1:8000/docs) or [ReDoc](http://127.0.0.1:8000/redoc). The database file defaults to `data/g45_backend.sqlite3`; set `G45_DATABASE_PATH` to change it.
+   The API lifespan initializes the SQLite schema and applies pending migrations only. It does not seed research data or load the LCA inference artifact. In a clean checkout without the ignored assignment export and a local SQLite database, startup can still succeed and `/api/health` can report a running service while aggregate endpoints return empty or unavailable results. Open [Swagger](http://127.0.0.1:8000/docs) or [ReDoc](http://127.0.0.1:8000/redoc). The database file defaults to `data/g45_backend.sqlite3`; set `G45_DATABASE_PATH` to change it.
 
 ## Schema, transactions and privacy
 
-`backend/migrations_sqlite/0001_initial_aggregate_schema.sql` creates all 14 aggregate tables, their foreign keys, uniqueness/check constraints and indexes. `schema_migrations` tracks applied migration filenames. Each migration runs transactionally; application requests use their own SQLite connection and commit on success or roll back on errors. Connections enable foreign keys and a 30-second busy timeout. SQL values are parameterized.
+`backend/migrations_sqlite/0001_initial_aggregate_schema.sql` creates all 14 aggregate tables, their foreign keys, uniqueness/check constraints and indexes. `schema_migrations` tracks applied migration filenames. Startup calls `initialize_database()` for schema creation and migrations; aggregate data loading is performed only by `python -m backend.app.seed`. Each migration runs transactionally; application requests use their own SQLite connection and commit on success or roll back on errors. Connections enable foreign keys and a 30-second busy timeout. SQL values are parameterized.
 
-The seed reads existing research artifacts and stores aggregate counts, model parameters, evaluation summaries, district-level aggregates, planning suggestions and relative report paths. It stores no raw NSS microdata, 16-field household keys, record-level assignments, or household rows. The LCA reference artifact remains versioned in `artifacts/phase4`; inference is never triggered by dashboard reads and no training endpoint exists.
+The explicit seed command reads existing research artifacts and stores aggregate counts, model parameters, evaluation summaries, district-level aggregates, planning suggestions and relative report paths. It stores no raw NSS microdata, 16-field household keys, record-level assignments, or household rows. The LCA reference artifact remains versioned in `artifacts/phase4`; inference is never triggered by dashboard reads and no training or household prediction endpoint exists. Do not create substitute data, regenerate assignments, or commit local databases and assignment exports.
 
 Class descriptions remain provisional and apply only to the 3,724 eligible rural Maharashtra households. The 2,110 complete-key households without an eligible observed barrier answer and the 8 incomplete-key households are not classified. External validation remains outstanding.
 
 ## Reports and security
 
-Environment configuration is loaded from `.env`; the API key is required for report routes. CORS defaults to local React development origins and GET/OPTIONS methods. Report requests resolve only to seeded Phase 3 Markdown artifacts under `reports/phase3`; the route writes an audit record. The API binds to loopback in the command above. Do not expose this development service publicly; a deployed service needs identity management, TLS, secrets storage and network controls.
+Environment configuration is loaded from `.env`; the API key is required for report routes and must remain server-side. CORS defaults to `http://localhost:5173` and `http://127.0.0.1:5173` with GET/OPTIONS methods. Report requests resolve only to seeded Phase 3 Markdown artifacts under `reports/phase3`; the route writes an audit record. The API binds to loopback in the command above. Do not expose this development service publicly; a deployed frontend origin must be added deliberately and a deployed service needs identity management, TLS, secrets storage and network controls. Browser code must not contain the report API key; use a server-side solution for report access.
 
 ## SQLAlchemy pure-Python investigation
 

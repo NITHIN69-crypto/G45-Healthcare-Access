@@ -6,7 +6,7 @@ This repository contains the research pipeline for grouping household profiles b
 
 The research pipeline and Phases 0–3 are complete. Phase 1 validates and links the seven level-wise NSS files using the complete 16-field household key, documents missingness and data quality, and builds household features. Phases 2 and 2B create eligibility-aware barrier analyses and compare exploratory clustering methods; the reference is a three-class StepMix LCA. Phase 3 evaluates PSU-held-out stability and documents model limitations.
 
-Phase 4 adds a read-only FastAPI backend backed locally by Python's built-in SQLite. It serves aggregate research results and the saved reference-model metadata. The `frontend/` directory is currently empty and reserved for the Manus/frontend implementation; no React application or prediction form is implemented yet.
+Phase 4 adds a read-only FastAPI backend backed locally by Python's built-in SQLite. It serves aggregate research results and saved reference-model metadata when the aggregate store has been seeded. The repository also contains the implemented React/TypeScript/Vite frontend under `frontend/`; it consumes real aggregate API responses and keeps household inference visibly disabled because no public prediction endpoint exists.
 
 The reference LCA is provisional and internally promising, not externally validated. Its 3,724-household eligible population excludes 2,110 complete-key households without an eligible observed barrier response and 8 incomplete-key households. Do not treat those excluded households as barrier-free or assign them one of the three classes.
 
@@ -75,20 +75,26 @@ Do not commit raw microdata to a public repository. Follow the NSO microdata acc
 
 Phase 4 provides a read-only FastAPI service and SQLite schema for aggregate research results using Python's built-in `sqlite3`. The reference three-class LCA remains provisional: internal PSU-held-out validation is promising, external validation is outstanding, and the classes apply only to the eligible observed-response sample. SQLite does not receive raw NSS rows or household identifiers.
 
-See [backend setup](docs/BACKEND_SETUP.md) for local setup, SQL migrations, aggregate database seeding and API startup. No Docker, SQLAlchemy or external database server is required for local development. The frontend contract is [docs/API_CONTRACT.md](docs/API_CONTRACT.md). OpenAPI is served at `/docs` and ReDoc at `/redoc`.
+See [backend setup](docs/BACKEND_SETUP.md) for local setup, SQL migrations, explicit aggregate database seeding and API startup. No Docker, SQLAlchemy or external database server is required for local development. The frontend contract is [docs/API_CONTRACT.md](docs/API_CONTRACT.md). OpenAPI is served at `/docs` and ReDoc at `/redoc`.
 
-To start the backend from the project root after installing `requirements.txt` and setting a local `.env`:
+The API lifespan initializes the SQLite schema and applies pending migrations only; it does not seed research data or load the LCA inference artifact. To populate aggregate results, run the explicit seed command from the project root after installing `requirements.txt` and setting a local `.env`:
 
     .\.venv\Scripts\python.exe -m backend.app.seed
+
+The seed command requires the local approved research artifacts, including the ignored assignment export used by the aggregate seeding path. In a clean checkout without that export and a local SQLite database, API startup can still succeed and `/api/health` can report that the service is running, while aggregate endpoints have empty or unavailable results. Do not create substitute data or regenerate research artifacts as part of frontend setup.
+
+Start the API separately:
+
     .\.venv\Scripts\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --reload
 
 ## Frontend development / Manus handoff
 
-- `frontend/` is an empty reserved directory. Scaffold the React/TypeScript application there; do not replace the Python research pipeline or backend.
-- Start the backend locally and inspect both `docs/API_CONTRACT.md` and `http://127.0.0.1:8000/openapi.json` before implementing API calls. The local API base is `http://127.0.0.1:8000/api`.
-- Use real endpoints and response data for dashboard, cluster, evaluation, district, intervention and report views. Implement loading, empty, unavailable and error states; do not substitute fabricated values or demo responses for research results.
-- There is **no public prediction/inference endpoint** in the current API. Do not create a UI that presents mock classifications or posterior probabilities as model outputs. A prediction workflow needs a separately approved backend endpoint and contract before it can submit inputs or display results.
+- The implemented React/TypeScript/Vite application lives under `frontend/`. From that directory, run `pnpm install --frozen-lockfile`, `pnpm dev`, `pnpm typecheck`, or `pnpm build` as needed. Vite serves local development on port `5173`.
+- Start the backend locally and inspect both `docs/API_CONTRACT.md` and `http://127.0.0.1:8000/openapi.json` before changing API calls. The frontend defaults to the local API base `http://127.0.0.1:8000/api`; override it with `VITE_API_BASE_URL` when needed.
+- The frontend uses real aggregate endpoints for dashboard, dataset, pipeline, experiment, cluster, evaluation, district and intervention views, with loading, empty, unavailable and error states. It must not substitute fabricated values or demo responses when aggregate research data is unavailable.
+- There is **no public prediction/inference endpoint** in the current API. The frontend must not present mock classifications or posterior probabilities as model outputs. A prediction workflow needs a separately approved backend endpoint and contract before it can submit inputs or display results.
 - The saved LCA only accepts its five documented binary eligible barrier-response features internally. Do not infer from demographics, turn missing responses into zero, classify excluded households, or expose the household key.
-- Report endpoints require `X-API-Key`. Keep that development key server-side; never embed it in browser JavaScript. Do not upload `.env`, SQLite databases, raw/processed household data, or row-level assignment artifacts.
+- Report endpoints require `X-API-Key`. Keep that key server-side; never embed it in browser JavaScript or a bundled frontend environment variable. A deployed report experience needs a server-side solution.
+- Backend CORS allows the configured local React development origins, including `http://localhost:5173` and `http://127.0.0.1:5173`. Do not broaden CORS arbitrarily; add an exact deployed frontend origin only as an intentional deployment configuration change.
 
 The private repository can be connected to Manus through its GitHub connector after the GitHub repository is created. Grant Manus access only to this repository and ask it to work in `frontend/` while respecting the API and research constraints above.
