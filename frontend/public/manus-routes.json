@@ -1,0 +1,11 @@
+{
+  "routes": [
+    { "path": "/", "title": "G45 — Home" },
+    { "path": "/clusters", "title": "G45 — Clusters" },
+    { "path": "/geography", "title": "G45 — Geography" },
+    { "path": "/interventions", "title": "G45 — Interventions" },
+    { "path": "/model-insights", "title": "G45 — Model Insights" },
+    { "path": "/research", "title": "G45 — Research" },
+    { "path": "/overview", "title": "G45 — Overview" }
+  ]
+}
