@@ -11,13 +11,20 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
+The package scripts also provide the verification commands:
+
+```bash
+pnpm typecheck
+pnpm build
+```
+
 The development server uses `http://localhost:5173`, which is one of the backend's default allowed CORS origins. The frontend defaults to `http://127.0.0.1:8000/api`; override it without committing a secret when the API is elsewhere:
 
 ```bash
 VITE_API_BASE_URL=http://127.0.0.1:8000/api pnpm dev
 ```
 
-In a second terminal, follow [`../docs/BACKEND_SETUP.md`](../docs/BACKEND_SETUP.md) to create the local virtual environment, seed the approved aggregate research records, and run the API on port 8000. If the approved Phase 2B assignment artifact is not present, the decoupled API can still start but aggregate research endpoints remain empty or unavailable; the frontend displays those states rather than substituting demo values.
+In a second terminal, follow [`../docs/BACKEND_SETUP.md`](../docs/BACKEND_SETUP.md) to create the local virtual environment, explicitly run `python -m backend.app.seed` when the approved aggregate research artifacts are available, and run the API on port 8000. API startup initializes SQLite schema and migrations only; it does not seed research data or load the LCA inference artifact. If the approved Phase 2B assignment artifact is not present, the API can still start but aggregate research endpoints remain empty or unavailable; the frontend displays those states rather than substituting demo values.
 
 ## Data and security boundaries
 
