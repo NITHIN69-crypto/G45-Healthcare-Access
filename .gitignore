@@ -1,6 +1,7 @@
 # Local secrets/configuration. Keep only the non-secret template.
 .env*
 !.env.example
+!.env.production.example
 .secrets/
 secrets/
 credentials/
