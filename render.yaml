@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: g45-healthcare-access-api
+    runtime: python
+    plan: starter
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    autoDeployTrigger: 'off'
+    maintenanceMode:
+      enabled: true
+    envVars:
+      - key: G45_DATABASE_PATH
+        value: /var/data/g45_backend.sqlite3
+      - key: G45_CORS_ORIGINS
+        value: http://localhost:5173,http://127.0.0.1:5173
+      - key: G45_API_KEY
+        generateValue: true
+      - key: G45_LOG_LEVEL
+        value: INFO
+    disk:
+      name: g45-aggregate-data
+      mountPath: /var/data
+      sizeGB: 1
