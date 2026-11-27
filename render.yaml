@@ -7,7 +7,9 @@ services:
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /api/health
-    autoDeployTrigger: off
+    autoDeployTrigger: 'off'
+    maintenanceMode:
+      enabled: true
     envVars:
       - key: G45_DATABASE_PATH
         value: /var/data/g45_backend.sqlite3
