@@ -30,7 +30,20 @@ The production target is the existing React/Vite app on Vercel and the existing 
 
 The original `data/g45_backend.sqlite3` was opened read-only and left untouched. A verified temporary backup was made at `C:\Users\ACER\AppData\Local\Temp\g45_backend_verified_backup.sqlite3`. It contains the same logical rows as the original, the expected aggregate counts, no household/person/respondent identifier columns, and no foreign-key violations. Keep the backup local until the Render service is ready; do not commit it, email it, or put it on a public file host.
 
-Transfer only after the Render service and its persistent disk exist, with maintenance mode still enabled. Use Render's authenticated SSH/SCP path to copy the file into a temporary name under `/var/data`, then place it at the configured path. Verify the counts and `PRAGMA foreign_key_check` on the remote file before disabling maintenance mode. Keep the original file and backup until the remote verification succeeds. Never run `python -m backend.app.seed` during deployment. Render documents persistent disks and service-scoped `scp -s` transfer in its [persistent disk guide](https://render.com/docs/disks).
+Transfer only after the Render service and its persistent disk exist, with maintenance mode still enabled. In the Render service dashboard, open **Connect → SSH** and copy the service-specific SSH host/user. Add your Render SSH public key to Account Settings if needed. From PowerShell, upload the verified copy to a temporary filename under the mounted disk:
+
+```powershell
+scp -s "C:\Users\ACER\AppData\Local\Temp\g45_backend_verified_backup.sqlite3" <SERVICE>@ssh.singapore.render.com:/var/data/g45_backend.sqlite3.upload
+```
+
+Replace `<SERVICE>@ssh.singapore.render.com` with the exact SSH destination shown by Render. Keep maintenance mode enabled. In the Render Dashboard Shell, verify the uploaded file, then atomically move it to `/var/data/g45_backend.sqlite3`:
+
+```bash
+python -c "import sqlite3; p='/var/data/g45_backend.sqlite3.upload'; c=sqlite3.connect('file:'+p+'?mode=ro',uri=True); expected={'datasets':1,'experiments':1,'model_versions':1,'cluster_profiles':3,'district_statistics':34,'intervention_profiles':3,'reports':8,'validation_runs':1,'processing_jobs':1,'audit_events':6}; actual={t:c.execute('SELECT count(*) FROM '+t).fetchone()[0] for t in expected}; assert actual==expected,(actual,expected); assert not c.execute('PRAGMA foreign_key_check').fetchall(); print(actual); c.close()"
+mv /var/data/g45_backend.sqlite3.upload /var/data/g45_backend.sqlite3
+```
+
+Restart the service while maintenance mode remains enabled, verify `/api/health` and the expected aggregate endpoint counts against the Render origin, set exact production `G45_CORS_ORIGINS`, and only then disable maintenance mode. Keep the original file and backup until remote verification succeeds. Never run `python -m backend.app.seed` during deployment. Render documents SSH setup and persistent disk transfer with `scp -s` in its [SSH guide](https://render.com/docs/ssh) and [persistent disk guide](https://render.com/docs/disks).
 
 Because this environment has no authenticated Render account/service, the transfer and remote database verification have **not** been performed. Do not deploy the current empty disk as if it contained research data. The Render service must remain private from frontend use until the manual transfer is complete.
 
